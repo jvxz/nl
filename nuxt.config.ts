@@ -4,8 +4,6 @@ import tailwindcss from '@tailwindcss/vite'
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
 
-  css: ['~/assets/css/globals.css'],
-
   devtools: { enabled: true },
 
   eslint: {
@@ -23,7 +21,6 @@ export default defineNuxtConfig({
     'reka-ui/nuxt',
     '@compodium/nuxt',
     '@nuxtjs/color-mode',
-    'vue-sonner/nuxt',
     '@vueuse/nuxt',
     'nuxt-security',
   ],
