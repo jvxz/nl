@@ -25,6 +25,12 @@ export default defineNuxtConfig({
     'nuxt-security',
   ],
 
+  imports: {
+    dirs: [
+      '~/server/utils',
+    ],
+  },
+
   vite: {
     plugins: [
       tailwindcss(),
